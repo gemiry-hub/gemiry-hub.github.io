@@ -29,6 +29,7 @@ each app's store listing and in-app "Privacy" / "Terms" links.
 | Duplicate Cleaner | `duplicatecleaner` | ✅ | ✅ |
 | FilmScan | `filmscan` | ✅ | — |
 | MonitorSync | `monitorsync` | ✅ | ✅ |
+| PasteShelf | `pasteshelf` | ✅ | — |
 | PDF Toys | `pdftoys` | ✅ | ✅ |
 | ProPartition | `propartition` | ✅ | — |
 | ProRecovery | `prorecovery` | ✅ | ✅ |

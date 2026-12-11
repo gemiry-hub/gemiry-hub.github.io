@@ -27,6 +27,7 @@ each app's store listing and in-app "Privacy" / "Terms" links.
 | Disk Info | `diskinfo` | ✅ | — |
 | Disk Speed | `diskspeed` | ✅ | — |
 | Duplicate Cleaner | `duplicatecleaner` | ✅ | ✅ |
+| Keyboard Tester | `keyboardtester` | ✅ | — |
 | FilmScan | `filmscan` | ✅ | — |
 | MonitorSync | `monitorsync` | ✅ | ✅ |
 | PasteShelf | `pasteshelf` | ✅ | — |

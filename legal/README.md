@@ -31,6 +31,7 @@ each app's store listing and in-app "Privacy" / "Terms" links.
 | FilmScan | `filmscan` | ✅ | — |
 | MonitorSync | `monitorsync` | ✅ | ✅ |
 | PasteShelf | `pasteshelf` | ✅ | — |
+| Passport Photo Creator | `passportcreator` | ✅ | — |
 | PDF Toys | `pdftoys` | ✅ | ✅ |
 | ProPartition | `propartition` | ✅ | — |
 | ProRecovery | `prorecovery` | ✅ | ✅ |

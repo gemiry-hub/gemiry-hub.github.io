@@ -23,6 +23,7 @@ each app's store listing and in-app "Privacy" / "Terms" links.
 | Audio Converter | `audioconverter` | ✅ | ✅ |
 | Authik | `authik` | ✅ | ✅ |
 | Battery Info | `batteryinfo` | ✅ | — |
+| Camera Viewer | `cameraviewer` | ✅ | — |
 | Cleaner11 | `cleaner11` | ✅ | ✅ |
 | Disk Info | `diskinfo` | ✅ | — |
 | Disk Speed | `diskspeed` | ✅ | — |
